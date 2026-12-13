@@ -11,15 +11,15 @@
         <maven.compiler.source>25</maven.compiler.source>
         <maven.compiler.target>25</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <storm.version>3.1.0</storm.version>
+        <storm.version>3.2.0</storm.version>
         <stormcrawler.version>3.5.1</stormcrawler.version>
-        <lombok.version>1.18.46</lombok.version>
+        <lombok.version>1.18.48</lombok.version>
         <linkchecker-persistence.version>3.0.0</linkchecker-persistence.version>
         <mariadb.version>3.5.7</mariadb.version>
         <h2.version>2.4.240</h2.version>
-        <mockserver.version>7.6.0</mockserver.version>
-        <mockito.version>5.23.0</mockito.version>
-        <junit.version>5.11.4</junit.version>
+        <mockserver.version>9.4.1</mockserver.version>
+        <mockito.version>5.25.0</mockito.version>
+        <junit.version>6.1.3</junit.version>
         <urlfrontier.version>2.4</urlfrontier.version>
     </properties>
     <build>
